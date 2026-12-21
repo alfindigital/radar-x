@@ -2,17 +2,17 @@
 
 RADAR-X is an evidence-first market-intelligence workflow for Indonesian equities. It turns a frozen Sectors snapshot into bounded reported-ownership patterns, a coverage-aware positioning index, foreign-flow context, and retrospective issuer-versus-IHSG outcomes.
 
-**Track:** Sectors Hackathon 2026, Track 3 — Market Intelligence
-**Live:** [radarx.web.id](https://radarx.web.id) (www → apex 308; beta alias: radar-x-beta.vercel.app)
-**Current verified snapshot:** through 2026-10-08
-**v3:** `/` is the unified dashboard (positioning index + distribution pressure in one tape); the standalone v2 board is retired and legacy `?v=radar`/`?f=` links resolve onto it.
-**Submission deadline in the current rules:** 8 October 2026, 23:59 WIB
+A dashboard for swing traders that maps where insiders, institutions and foreign investors are positioned in Indonesian (IDX) stocks, based on public disclosures from Sectors. Every score links back to its evidence, and missing data is shown as missing, never as zero.
+
+**Coba langsung: https://radarx.web.id**
+
+Built for Sectors Hackathon 2026, Track 3 (Market Intelligence). Current verified snapshot: through 2026-10-08. The `/` page is the unified dashboard (positioning index and distribution pressure in one tape).
 
 The repository is designed to run without credentials or network access. The checked-in raw snapshot is read-only at runtime; generated v2 artifacts are hash-verified before the app serves them. Provider ingestion is optional and is not required for the demo.
 
 ## Research workflow
 
-1. **Scan the Board.** Filter the full 962-issuer cohort by accumulation or distribution and inspect component coverage rather than a hidden truncated page.
+1. **Scan the Board.** Filter the full issuer cohort (964 score rows in the saved snapshot) by accumulation or distribution and inspect component coverage rather than a hidden truncated page.
 2. **Open evidence.** Follow an issuer or candidate pattern to see the bounded event window, holder names, transaction date, feed report date, safe source links, foreign flow, and missing observations.
 3. **Measure the past.** Read the 7-, 30-, and 60-day matched-session outcomes. Incomplete horizons stay Pending or Unavailable and are never shown as zero.
 
@@ -76,6 +76,6 @@ npm run test:e2e
 
 The browser suite runs against the local snapshot, blocks Sectors and Arjum domains, and covers desktop and mobile navigation, distribution rows, issuer search, source URLs, case outcome states, and unknown issuers. See [release evidence](docs/verification/release-evidence.md) and [claims](docs/CLAIMS.md) for the latest recorded run.
 
-## Competition handoff
+## License
 
-The portal remains a draft. The final submission requires a public repository URL, a one-minute public teaser, a public or unlisted judging video of at most three minutes, an English one-sentence problem statement, Track 3, a team snapshot, and a required social post URL. Do not click **Submit final** until the release checklist is reviewed by the user.
+[MIT](LICENSE)
