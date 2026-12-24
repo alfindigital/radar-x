@@ -17,7 +17,7 @@
     "backfill": "tsx scripts/ingest.ts filings --months 6 && tsx scripts/ingest.ts index && tsx scripts/ingest.ts flows --limit 253 --only-missing && tsx scripts/ingest.ts prices --limit 253 --only-missing && tsx scripts/ingest.ts holders --limit 253 --only-missing && tsx scripts/ingest.ts broker --limit 40 --only-missing && tsx scripts/compute.ts --as-of today"
   },
   "dependencies": {
-    "next": "16.4.3",
+    "next": "16.4.5",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "recharts": "^3.10.1",
@@ -30,9 +30,12 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.5",
     "tailwindcss": "^4",
     "tsx": "^4.23.13",
     "typescript": "^5"
+  },
+  "overrides": {
+    "minimatch@10": "^11.0.8"
   }
 }
