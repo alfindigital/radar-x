@@ -27,9 +27,15 @@ const jetMono = JetBrains_Mono({
 export const maxDuration = 60;
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://radarx.web.id"),
   title: "RadarX · IDX Market Intelligence",
   description:
     "A reproducible market-intelligence view of Indonesian equity disclosures: positioning, distribution pressure, reported ownership, and measured historical outcomes.",
+  // "./" resolves to each page's own path, so ?lang= and tracking variants share one canonical.
+  alternates: { canonical: "./" },
+  // The share image itself comes from app/opengraph-image.png.
+  openGraph: { type: "website", siteName: "RadarX", url: "./" },
+  twitter: { card: "summary_large_image" },
 };
 
 // Radar scope mark — lit phosphor wedge + beam + one blip in a console badge chip.

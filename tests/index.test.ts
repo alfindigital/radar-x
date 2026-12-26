@@ -13,3 +13,4 @@ import "./chart-geometry.test";
 import "./feeds.test";
 import "./broker-cohort.test";
 import "./exitwatch.test";
+import "./share-preview.test";
