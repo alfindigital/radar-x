@@ -17,12 +17,8 @@ Executed natively by Devin 2026-10-05 — all 11 tasks complete.
 | 10 | metodologi + claims + copy | ✅ | `/metodologi` v3 section; metadata → "IDX Market Intelligence"; `docs/EVIDENCE_V3.md` |
 | 11 | `cohorttop` + verify | ✅ | 31 symbols × 2 calls = 62 calls, echo verified; overlay live in engine |
 
-## Remaining (owner-side / polish)
+## Completed checks
 
-- Judging video re-record — new money-shot: Exit Watch board → dossier
-  tug-of-war → suppressed honest state (≤3 min).
-- Portal submission copy + social post update for v3 framing (draft updated
-  in `docs/SUBMISSION.md`).
 - ~~Visual QA sweep at 360px mobile width~~ → DONE 2026-10-05 —
   `node scripts/qa-mobile.mjs`, evidence in `docs/verification/mobile-qa-360/`;
   fixed header clip + broker key collision.

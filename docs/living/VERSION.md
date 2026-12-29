@@ -1,8 +1,8 @@
 # VERSION — RADAR-X
 
-## [Unreleased] — radarx-v3 "Exit Watch"
+## radarx-v3 "Exit Watch" (2026-10-08 snapshot)
 
-### Added (planned → per-task landing)
+### Added
 - 6 Sectors feeds: broker registry, cohort top buyer/seller, broker top daily, suspensions, corporate actions, free float
 - `exitwatch.json` derived artifact — exit-pressure score 0–100 + flags
 - Exit Watch board (default `/`), dossier Exit Door, `/broker` + `/broker/[code]`
